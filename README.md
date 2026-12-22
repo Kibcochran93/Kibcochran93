@@ -4,12 +4,18 @@
 
 I help customers evaluate technology and turn business requirements into practical technical solutions. I bring 10+ years of customer-facing experience across SaaS, cybersecurity, managed IT services, and telecommunications, with a background in software testing and technical support.
 
-**Open to new opportunities:** Solutions Engineer, Sales Engineer, Technical Solutions Consultant, and Technical Account Manager. Remote (US) or hybrid in southwest Missouri / Kansas City.
+**Open to new opportunities:** Solutions Engineer, Sales Engineer, Technical Solutions Consultant, and Technical Account Manager. Remote (US) or hybrid in Springfield or Kansas City, Missouri.
+
+## Featured project
+
+[**ClearPath Workbench**](https://github.com/Kibcochran93/clearpath-workbench) · [Download the captioned walkthrough (2:39)](https://github.com/Kibcochran93/clearpath-workbench/releases/download/community-preview/ClearPath-Workbench-Captioned-Walkthrough.mp4)
+
+I built ClearPath Workbench to turn discovery notes into a demo a sales team can rehearse. The case study shows how I would answer a support manager’s question about overdue escalations and check whether the demo answered it.
 
 ## Professional experience
 
 - **SEAtS Software | Founding Solutions Engineer:** Established North American presales resources, built demo environments and enablement playbooks, and coordinated higher education integrations and implementations.
-- **DataLocker | Sales Engineer & Technical Account Manager:** Supported enterprise cybersecurity evaluations, including Fortune 100 accounts, through technical discovery, tailored demonstrations, proofs of concept, device management, and onboarding.
+- **DataLocker | Account Manager & Sales Engineer:** Supported enterprise cybersecurity evaluations, including Fortune 100 accounts, through technical discovery, tailored demonstrations, proofs of concept, device management, and onboarding.
 - **DataLocker | Software Test Engineer:** Designed functional, regression, and system tests for encrypted hardware and firmware; developed test automation.
 - **Earlier experience:** Managed IT services, network and VoIP support, and Agile software delivery.
 
@@ -29,14 +35,6 @@ I help customers evaluate technology and turn business requirements into practic
 | Integrations & security | SSO (SAML/OAuth), SIS/LMS integrations, access controls, encryption, networking |
 | Delivery & quality | Implementation coordination, technical documentation, Agile practices, test planning |
 | Platforms & tools | SafeConsole, Salesforce, HubSpot, Jira, Confluence, Microsoft 365 |
-
-## Featured project
-
-### [ClearPath Workbench](https://github.com/Kibcochran93/clearpath-workbench)
-
-An AI-assisted demo engineering project focused on helping sales teams build, rehearse, and share product demonstrations. It reflects my interest in improving technical presales workflows with automation and Model Context Protocol (MCP).
-
-Explore the repository for setup instructions and a captioned walkthrough.
 
 ## Currently exploring
 
