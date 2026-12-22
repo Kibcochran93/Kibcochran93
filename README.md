@@ -1,75 +1,55 @@
 # Kib Cochran
 
-**GTM (Go-to-Market) Solutions Engineer | Market Intelligence, Enablement, and Technical Pre-Sales | Arkansas, USA**
+**Solutions Engineer | Technical Presales | Enterprise SaaS & Cybersecurity**
 
-Founding US hire at a higher education SaaS (software as a service) company. I built the North American go-to-market motion from scratch: the strategy, the playbooks, the systems, and the services offer. 8+ years across software testing, enterprise cybersecurity sales, and solutions engineering.
+I help customers evaluate technology and turn business requirements into practical technical solutions. I bring 10+ years of customer-facing experience across SaaS, cybersecurity, managed IT services, and telecommunications, with a background in software testing and technical support.
 
-## What I Do
+**Open to new opportunities:** Solutions Engineer, Sales Engineer, Technical Solutions Consultant, and Technical Account Manager. Remote (US) or hybrid in southwest Missouri / Kansas City.
 
-**Market intelligence and research**
+## Professional experience
 
-- Built a US market intelligence document from 16 board meeting transcripts, with a buyer language bank, vocabulary substitution table, and vendor register
-- Maintain competitive coverage across 17 competitors, plus primary research on competitor professional services
+- **SEAtS Software | Founding Solutions Engineer:** Established North American presales resources, built demo environments and enablement playbooks, and coordinated higher education integrations and implementations.
+- **DataLocker | Sales Engineer & Technical Account Manager:** Supported enterprise cybersecurity evaluations, including Fortune 100 accounts, through technical discovery, tailored demonstrations, proofs of concept, device management, and onboarding.
+- **DataLocker | Software Test Engineer:** Designed functional, regression, and system tests for encrypted hardware and firmware; developed test automation.
+- **Earlier experience:** Managed IT services, network and VoIP support, and Agile software delivery.
 
-**Go-to-market strategy**
+## Selected outcomes
 
-- Built the North American GTM strategy and launched it at a national higher education technology conference
-- Designed a three-scope enrollment management framework and identified an open competitive lane in compliance: last date of attendance, Return to Title IV (R2T4), census reporting, and Satisfactory Academic Progress (SAP) monitoring
-- Prepared go/no-go decision materials for leadership
+| Outcome | Business impact |
+| :--- | :--- |
+| Implementation timelines | Reduced from 12+ weeks to 4 weeks through standardized processes and issue resolution |
+| Customer onboarding | Reduced onboarding time by 20% through implementation playbooks |
+| Test automation | Saved approximately 80 hours per release |
 
-**Sales enablement and content**
+## Technical capabilities
 
-- Rebuilt the sales playbook, moving from pilot-first selling to BANT (Budget, Authority, Need, Timeline) and MEDDPICC (Metrics, Economic buyer, Decision criteria, Decision process, Paper process, Identify pain, Champion, Competition) qualification
-- Rebuilt the Account-Based Marketing (ABM) playbook for the US market, including a health sciences motion
-- State performance-based funding battlecards, persona cards, outreach sequences, and request for proposal (RFP) responses
+| Area | Experience |
+| :--- | :--- |
+| Presales | Technical discovery, solution scoping, product demos, POCs, sales enablement |
+| Integrations & security | SSO (SAML/OAuth), SIS/LMS integrations, access controls, encryption, networking |
+| Delivery & quality | Implementation coordination, technical documentation, Agile practices, test planning |
+| Platforms & tools | SafeConsole, Salesforce, HubSpot, Jira, Confluence, Microsoft 365 |
 
-**Revenue operations**
+## Featured project
 
-- CRM (customer relationship management) data hygiene and duplicate record cleanup
-- Root-cause analysis of email deliverability and DNS (Domain Name System) issues across two domains
-- Led a prospecting data platform evaluation and two-year contract decision, then built the prospecting workflow across the stack
-- Turned a weekly pipeline review into a reusable AI-assisted workflow
+### [ClearPath Workbench](https://github.com/Kibcochran93/clearpath-workbench)
 
-**Offer and pricing design**
+An AI-assisted demo engineering project focused on helping sales teams build, rehearse, and share product demonstrations. It reflects my interest in improving technical presales workflows with automation and Model Context Protocol (MCP).
 
-- Built a professional services rate card: discovery SOP (standard operating procedure), segment framing by financial posture, two-track pricing, prospect-facing one-pager, and campaign brief
+Explore the repository for setup instructions and a captioned walkthrough.
 
-**Technical pre-sales and delivery**
+## Currently exploring
 
-- Discovery, technical fit scoring, demos, and call prep
-- Led four higher education implementations, including a single sign-on (SSO) integration
+- Local AI infrastructure and agent workflows using Ollama, Open WebUI, and MCP.
+- Python scripting and practical automation projects.
 
-**Tools:** HubSpot, Apollo, GovSpend, Notion
+## Certifications & education
 
-## Strengths
+- CompTIA CySA+ and ISC2 Certified in Cybersecurity (CC)
+- ISTQB CTFL and ITIL
+- B.A. in Communication Management, Harding University
+- Certificate in Information Systems, Arkansas State University Mountain Home
 
-- US higher education regulatory fluency: Title IV federal student aid, SEVIS (Student and Exchange Visitor Information System), clock-hour attendance, and state funding models
-- Competitive positioning by adjacency rather than displacement
-- Evidence-based messaging, checked against primary sources
-- Process documentation with guardrails and evidence labels
-- Security background that covers questionnaires and vendor reviews
+## Let's connect
 
-## Background
-
-- Enterprise cybersecurity sales and sales engineering, working Fortune 100 accounts
-- Software test engineering, IT support, and customer success
-- Certifications: CompTIA Cybersecurity Analyst (CySA+) and ISC2 Certified in Cybersecurity (CC)
-- Bachelor of Arts in Business, Harding University
-
-## Currently Learning and Building
-
-- Robotics and Internet of Things (IoT): programmable logic controllers (PLC), Robot Operating System 2 (ROS 2), and microcontroller and embedded systems courses
-- Python fundamentals, for scripting and robotics work
-- A DIY terrain-mapping drone
-- Hands-on skills: soldering, 3D printing, assembly, and troubleshooting
-
-## Open To
-
-- Roles: GTM Solutions Engineer, Technical Product Marketing Manager, and Principal Product Marketing Manager
-- Industries: vertical and compliance-heavy B2B SaaS, especially EdTech / higher education, cybersecurity, and identity
-- Work style: remote or hybrid
-
-## Connect
-
-- LinkedIn: [linkedin.com/in/kib-cochran](https://www.linkedin.com/in/kib-cochran)
-
+[LinkedIn](https://www.linkedin.com/in/kib-cochran) | [GitHub repositories](https://github.com/Kibcochran93?tab=repositories)
